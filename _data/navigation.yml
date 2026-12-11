@@ -8,23 +8,23 @@
 #      Markdown formatted page while the second is generated using JSON.
 
 main:
-  - title: "Publications"
+  - title: "Work in Progress"
     url: /publications/
 
-  - title: "Talks"
+  - title: "Science Fair Projects"
     url: /talks/    
 
-  - title: "Teaching"
+  - title: "Hisory Fair Projects"
     url: /teaching/    
     
-  - title: "Portfolio"
+  - title: "Piano and Music"
     url: /portfolio/
         
-  - title: "Blog Posts"
-    url: /year-archive/
+  #- title: "Blog Posts"
+  #  url: /year-archive/
     
-  - title: "CV"
-    url: /cv/
+  #- title: "CV"
+  #  url: /cv/
     
-  - title: "Guide"
-    url: /markdown/
+  #- title: "Guide"
+  #  url: /markdown/
